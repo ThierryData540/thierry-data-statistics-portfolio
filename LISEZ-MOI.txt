@@ -1,0 +1,14 @@
+VERSION MULTI-PAGES DU PORTFOLIO THIERRY DATA
+
+Cette version sépare les rubriques en pages distinctes.
+Fichiers : index.html, apropos.html, realisations.html, excel.html,
+statistique.html, collecte.html, visualisation.html, contact.html et style.css.
+
+Pour publier : décompresser ce ZIP, puis importer TOUS les fichiers à la racine
+du dépôt GitHub existant, en remplaçant les fichiers de même nom.
+Ne pas importer le dossier parent lui-même : importer les fichiers qu'il contient.
+
+La publication GitHub Pages existante (branche principale, dossier racine)
+doit rester activée. Après validation, patienter quelques minutes puis actualiser le site.
+
+Les exemples d'Excel sont signalés comme fictifs. Les coordonnées restent à renseigner.

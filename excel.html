@@ -1,14 +1,124 @@
-<!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Portfolio professionnel de Thierry — Excel, statistiques, collecte et visualisation des données.">
-<title>Excel | Thierry Data</title><link rel="stylesheet" href="style.css"></head>
-<body><header><div class="nav"><a class="brand" href="index.html">THIERRY <span>DATA</span></a><nav class="navlinks"><a class="" href="index.html">Accueil</a><a class="" href="apropos.html">À propos</a><a class="" href="realisations.html">Réalisations</a><a class="active" href="excel.html">Excel</a><a class="" href="statistique.html">Statistique</a><a class="" href="collecte.html">Collecte</a><a class="" href="visualisation.html">Visualisation</a><a class="" href="contact.html">Contact</a></nav></div></header>
+<title>Excel | Thierry Data</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+<div class="nav">
+<a class="brand" href="index.html">THIERRY <span>DATA</span></a>
+<nav class="navlinks">
+<a href="index.html">Accueil</a>
+<a href="apropos.html">À propos</a>
+<a href="realisations.html">Réalisations</a>
+<a class="active" href="excel.html">Excel</a>
+<a href="statistique.html">Statistique</a>
+<a href="collecte.html">Collecte</a>
+<a href="visualisation.html">Visualisation</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+
 <main>
-<div class="kicker">Analyse et traitement</div><h1>Mes exercices Excel</h1><p>Cette page rassemble les exercices pratiques réalisés progressivement sur téléphone à partir d’une base de données fictive de 30 personnes.</p>
-<div class="grid"><article class="project"><span class="type">Nettoyage des données</span><h2>Préparer les données</h2><p>Vérification et nettoyage des valeurs de revenus afin de pouvoir effectuer les calculs.</p></article>
-<article class="project"><span class="type">Fonctions de base</span><h2>Calculs statistiques</h2><p>Utilisation de MOYENNE, MIN, MAX et SOMME pour résumer une série de valeurs.</p></article>
-<article class="project"><span class="type">Comptage</span><h2>Fréquences avec NB.SI</h2><p>Comptage des personnes par catégorie, par exemple selon le sexe ou la province.</p></article>
-<article class="project"><span class="type">Présentation</span><h2>Pourcentages et graphiques</h2><p>Calcul des proportions et création de graphiques avec étiquettes de données.</p></article></div>
-<div class="notice">Exercices d’apprentissage réalisés sur des données fictives. Les résultats détaillés seront publiés après préparation et vérification.</div>
-</main><footer>© <span id="year"></span> Thierry Data & Statistics Portfolio</footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+<div class="kicker">Analyse et traitement</div>
+
+<h1>Mes exercices Excel</h1>
+
+<p>
+Cette page présente mes exercices pratiques réalisés progressivement
+sur téléphone à partir d'une base de données fictive de 30 personnes.
+</p>
+
+<div class="grid">
+
+<article class="project">
+<span class="type">Nettoyage des données</span>
+<h2>1. Préparer les données</h2>
+<p>Vérification et nettoyage des valeurs de revenus.</p>
+<details>
+<summary>Voir les détails</summary>
+<p>Objectif : préparer une base de données avant son analyse.</p>
+<ul>
+<li>Vérification des données.</li>
+<li>Nettoyage des valeurs.</li>
+<li>Préparation des colonnes pour les calculs.</li>
+</ul>
+</details>
+</article>
+
+<article class="project">
+<span class="type">Fonctions de base</span>
+<h2>2. Calculs statistiques</h2>
+<p>Utilisation des principales fonctions statistiques.</p>
+<details>
+<summary>Voir les détails</summary>
+<p>Fonctions étudiées :</p>
+<ul>
+<li>MOYENNE()</li>
+<li>MIN()</li>
+<li>MAX()</li>
+<li>SOMME()</li>
+</ul>
+<p>Objectif : résumer et analyser les données numériques.</p>
+</details>
+</article>
+
+<article class="project">
+<span class="type">Comptage</span>
+<h2>3. Fréquences avec NB.SI</h2>
+<p>Comptage des personnes selon différentes catégories.</p>
+<details>
+<summary>Voir les détails</summary>
+<p>Utilisation de NB.SI() pour compter les personnes selon :</p>
+<ul>
+<li>Le sexe.</li>
+<li>La province.</li>
+<li>La profession.</li>
+</ul>
+<p>Objectif : construire des tableaux de fréquences.</p>
+</details>
+</article>
+
+<article class="project">
+<span class="type">Présentation</span>
+<h2>4. Pourcentages et graphiques</h2>
+<p>Calcul des proportions et présentation visuelle.</p>
+<details>
+<summary>Voir les détails</summary>
+<ul>
+<li>Calcul des pourcentages.</li>
+<li>Création de graphiques.</li>
+<li>Ajout des étiquettes de données.</li>
+<li>Présentation des résultats.</li>
+</ul>
+<p>Objectif : rendre les résultats faciles à comprendre.</p>
+</details>
+</article>
+
+</div>
+
+<div class="notice">
+Ces exercices sont réalisés à partir de données fictives
+dans un objectif d'apprentissage.
+Les fichiers Excel seront ajoutés progressivement.
+</div>
+
+</main>
+
+<footer>
+© <span id="year"></span> Thierry Data & Statistics Portfolio
+</footer>
+
+<script>
+document.getElementById('year').textContent =
+new Date().getFullYear();
+</script>
+
+</body>
+</html>
